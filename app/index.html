@@ -1,0 +1,43 @@
+<!doctype html>
+<html lang="he" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>של״ח שלי</title>
+<meta name="description" content="מסעות, גיחות, מש״צים ומחסן של״ח – הכול במקום אחד. של״ח · מקיף זילברמן · באר-שבע">
+<meta property="og:title" content="של״ח שלי">
+<meta property="og:description" content="מסעות, גיחות, מש״צים ומחסן של״ח – הכול במקום אחד">
+<meta property="og:image" content="https://shelach-zilberman.github.io/app/og-app.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:url" content="https://shelach-zilberman.github.io/app/">
+<meta property="og:type" content="website">
+<meta property="og:locale" content="he_IL">
+<meta name="theme-color" content="#2E4B3B">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="של״ח שלי">
+<meta name="apple-mobile-web-app-status-bar-style" content="default">
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="icon" type="image/png" sizes="192x192" href="icon-192.png">
+<link rel="apple-touch-icon" href="apple-touch-icon.png">
+<style>
+  html, body { margin: 0; height: 100%; background: #F5F0E6; }
+  iframe { position: fixed; inset: 0; width: 100%; height: 100%; border: 0; }
+  .wait { position: fixed; inset: 0; display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 14px; font-family: Arial, sans-serif; color: #4F5A54; }
+  .wait img { width: 96px; height: 96px; border-radius: 22px; }
+</style>
+</head>
+<body>
+<div class="wait"><img src="icon-192.png" alt=""><span>טוען את של״ח שלי…</span></div>
+<script>
+  /* כתובת האפליקציה ב-Google Apps Script – אם תשתנה אי פעם, מעדכנים רק את השורה הזו */
+  var EXEC = "https://script.google.com/macros/s/AKfycbzvC5FH83Jt5oHcOxZpywaRggFr4N636xXO9EB_Nu6PHpasd2XE4htOqPXqHcaMvu7b/exec";
+  var f = document.createElement('iframe');
+  f.src = EXEC + window.location.search;
+  f.allow = 'clipboard-write; web-share';
+  f.title = 'של״ח שלי';
+  document.body.appendChild(f);
+</script>
+</body>
+</html>
